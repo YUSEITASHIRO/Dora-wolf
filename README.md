@@ -9,7 +9,7 @@
 
 | 項目 | 内容 |
 |------|------|
-| **タイトル** | ドラ狼 (DORA-WOLF) |
+| **タイトル** | ドラえもん人狼 (DORA-WOLF) |
 | **ジャンル** | パーティーゲーム / 人狼 (Werewolf) |
 | **プラットフォーム** | Web Browser (Mobile Optimized) |
 | **使用言語・技術** | HTML5 / Vanilla CSS / Vanilla JavaScript |
